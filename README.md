@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://github.com/notvarprod/notvarprod/raw/main/1.PNG" />
-</p>
-
 # Привет, я Данил 👋🏻
 
 
